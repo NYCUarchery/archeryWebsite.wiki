@@ -1,3 +1,4 @@
+# 總覽
 現在專案底下有一個`manifests`的資料夾，裡面提供了要把這個app部屬到一個K8s叢集所需要的檔案。
 
 你需要以下的東西：
@@ -9,7 +10,7 @@
 kubectl apply -f <file1>,<file2>,...
 ```
 
-# 本地叢集
+## 本地叢集部屬
 你需要把request forward進docker容器運行的虛擬機（如果你已經是用Linux的話應該就不用）：
 ```bash
 kubectl port-forward svc/reverse-proxy 8080:80
