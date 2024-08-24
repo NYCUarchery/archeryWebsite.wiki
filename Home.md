@@ -1,1 +1,6 @@
-Welcome to the archeryWebsite wiki!
+
+這個系統的主要功能是拿來舉辦比賽。
+
+目前有的功能：
+- 舉辦比賽到資格賽的部分
+- 計算團體賽的總分
