@@ -38,7 +38,7 @@ npm ci
 
 從後端的swagger生成api client：
 ```bash
-npx swagger-typescript-api -p ..\backend\docs\swagger.json -o .\types\ --axios --module-name-first-tag
+npx swagger-typescript-api -p ..\backend\docs\swagger.json -o .\src\types\ --axios --module-name-first-tag
 ```
 
 因為需要後端以及DB的存在，需要用docker把整個專案compose起來。
