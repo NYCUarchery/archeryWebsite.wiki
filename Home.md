@@ -31,6 +31,16 @@ mode: dev # 目前只有是test的時候會有特殊效果
 
 ## 前端環境
 
+進到前端的資料夾底下安裝所需要的套件：
+```bash
+npm ci
+```
+
+從後端的swagger生成api client：
+```bash
+npx swagger-typescript-api -p .\backend\docs\swagger.json -o .\frontend_scoring\types\ --axios --modular --module-name-index 1
+```
+
 因為需要後端以及DB的存在，需要用docker把整個專案compose起來。
 ```bash
 docker-compose -f .\docker-compose-dev.yml up --build
