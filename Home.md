@@ -31,19 +31,9 @@ mode: dev # 目前只有是test的時候會有特殊效果
 
 ## 前端環境
 
-進到前端的資料夾底下安裝所需要的套件：
-```bash
-npm ci
-```
-
-從後端的swagger生成api client：
-```bash
-npx swagger-typescript-api -p ..\backend\docs\swagger.json -o .\src\types\ --axios --module-name-first-tag
-```
-
 因為需要後端以及DB的存在，需要用docker把整個專案compose起來。
 ```bash
-docker-compose -f .\docker-compose-dev.yml up --build
+ docker compose -f .\docker-compose-dev.yml up --watch --build
 ```
 
 目前沒有seeder，要測試畫面的話我們可以把之前比賽的資料重新塞到資料庫裏面，步驟如下：
@@ -58,4 +48,11 @@ docker exec -i archerywebsite-mysql-1 bash -c "mysql -u root -proot testdb < /tm
 ```
 
 127.0.0.1:80可以看到畫面。
+
+### 關於開發
+
+從後端swagger生成的檔案可以生成方便API呼叫的TS classes：
+```bash
+npx swagger-typescript-api -p ..\backend\docs\swagger.json -o .\src\types\ --axios --module-name-first-tag
+```
 
