@@ -29,7 +29,7 @@ mode: dev # 目前只有是test的時候會有特殊效果
 
 然後執行main.go就可以了。
 
-## 前端環境
+## 前端
 
 因為需要後端以及DB的存在，需要用docker把整個專案compose起來。
 ```bash
