@@ -21,7 +21,7 @@ docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATAB
 ```yaml
 username: root
 password: password
-host: localhost
+host: localhost # Windows 有可能要設定成127.0.0.1，不然有可能會連到docker VM的localhost。
 port: 3306
 database: archery_website
 mode: dev # 目前只有是test的時候會有特殊效果
