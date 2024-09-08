@@ -51,7 +51,8 @@ docker exec -i archerywebsite-mysql-1 bash -c "mysql -u root -proot testdb < /tm
 
 ### 關於開發
 
-從後端swagger生成的檔案可以生成方便API呼叫的TS classes：
+
+從後端swagger生成的檔案可以生成方便API呼叫的TS classes（要到`./frontend`底下，沒有的話生一個。）：
 ```bash
 npx swagger-typescript-api -p ..\backend\docs\swagger.json -o .\src\types\ --axios --module-name-first-tag
 ```
